@@ -8,6 +8,25 @@ Numerische Dateiversionen (`0.1.x`) gibt es erst ab dem Paket **Lebendige Ausrü
 
 Quellen sind die lokalen Playtest-Pakete unter `releases/` (jeweils `LIESMICH.txt`, `BUILD.json`, gelegentlich `AENDERUNGEN.txt`), die zugehörigen Zip-Prüfsummen, das lokale Projekt-Git und – für 0.1.40 – das GitHub-Release `v0.1.40`. Daten ohne Uhrzeit stammen aus dem in der Quelle genannten Kalendertag. Uhrzeiten sind in **Europe/Warsaw**, sofern eine Zeitangabe vorliegt.
 
+## [0.1.51] – 2026-11-28
+
+### Neu
+- Echtzeit-Skillsystem: alle 38 Skillbaum-Fähigkeiten im Echtzeitkampf mit Animation, Trefferform, Abklingzeit und Effekt; vier Slots auf 1–4 bzw. LB halten + A/B/X/Y; waffenunabhängig; Einmal-pro-Kampf-Skills mit langer Abklingzeit.
+- Freie Kamera (drehen, neigen, zoomen, Perspektive) mit fester Kamera als Rückfall.
+- Inventar als 6×4-Raster.
+
+### Verbessert
+- Rundenkampf: Waffenangriff ohne EN-Kosten und unbegrenzt.
+- Stoß (G) auch ohne Schild als schwächerer Stoß.
+- Rüstungspuppe mit Holzbeinen; Beinrüstung schwebt nicht mehr.
+- PvP: Skills mit 60 % Schaden, Betäubung gegen Spieler halbiert.
+- Koop-Protokoll 54; keine gemischten Sitzungen mit älteren Builds (auch nicht mit 0.1.50).
+
+### Prüfgrenzen
+- Linux-Build experimentell, nativer Linux-Start ungetestet.
+- Echter Zwei-PC-Internet-/EOS-Test steht aus.
+- Einige Echtzeit-Skills vereinfacht (z. B. Rettungsgriff ohne Wiederbelebung); Effekte vor allem mit fester Kamera geprüft.
+
 ## [0.1.50] – 2026-11-27
 
 ### Verbessert

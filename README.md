@@ -8,17 +8,20 @@ Dies ist das öffentliche Playtest-Repository. Hier liegen die spielbaren Window
 
 **[Neueste Playtest-Version herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/latest)**
 
-Aktuell veröffentlicht: **Playtest 0.1.50** (27.11.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 52). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
+Aktuell veröffentlicht: **Playtest 0.1.51** (28.11.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 54). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
 
-## Neu in 0.1.50
+## Neu in 0.1.51
 
-- **Questlog:** Statussymbole für laufende, abgabebereite und abgeschlossene Aufträge; Details einzeln aufklappen.
-- **Spielstände löschen:** im Laden-Dialog mit Bestätigung. Der aktuell geladene Slot ist geschützt.
-- **Klick-Zielhilfe:** unter Einstellungen > Tastenbelegung abschaltbar. Klicks auf den sichtbaren Gegnerkörper richten den Angriff auf dessen Standort aus; Reichweite, Deckung und Ausweichen gelten weiterhin.
-- **Abtrünnige:** drei gespeicherte Zufallsbegegnungsstellen mit bewaffneten humanoiden Gegnern in der Echtzeit-Oberwelt. Kein erneutes Würfeln bei jedem Gebietswechsel, keine doppelte Beute für besiegte Mitglieder.
-- Alle Änderungen aus 0.1.49 bleiben enthalten.
+- **Echtzeit-Skillsystem:** alle 38 über den Skillbaum erlernbaren Fähigkeiten funktionieren jetzt auch im Echtzeitkampf, jeweils mit eigener Animation, Trefferform, Abklingzeit und eigenem Effekt. Vier Fähigkeiten-Slots: Tastatur **1–4**, Controller **LB halten + A/B/X/Y**. Skills sind waffenunabhängig; Einmal-pro-Kampf-Skills haben im Echtzeitkampf eine lange Abklingzeit (25–50 s).
+- **PvP:** Skills machen gegen Spieler 60 % Schaden, Betäubungen wirken auf Spieler halb so lang. Gegner und Bosse sind nicht betroffen.
+- **Freie Kamera:** drehen, neigen, zoomen und optional Perspektive (Alt+Maus/Alt+Mausrad, `,`/`.`, K frei/fest, O Perspektive, Pos1 zurücksetzen; Pad: rechter Stick, LT+LB/RB Zoom, LT+View frei/fest). LT+LB bleibt Kamera-Zoom und löst keinen Skill aus.
+- **Inventar:** Rucksack als 6×4-Raster mit Detailanzeige beim Überfahren.
+- **Rundenkampf:** der Waffenangriff kostet kein EN mehr und ist unbegrenzt; Skills kosten weiterhin EN.
+- **Stoß (G):** funktioniert auch ohne Schild als schwächerer Stoß mit Rückstoß.
+- **Rüstungspuppe:** Holzbeine statt Stange; Beinrüstung schwebt nicht mehr.
+- Alle Änderungen aus 0.1.50 bleiben enthalten.
 
-Für Koop müssen alle Teilnehmenden **0.1.50 / Protokoll 52** verwenden. Ältere Versionen sind inkompatibel. Linux ist experimentell; nativer Linux-Start und Internet/EOS auf zwei echten PCs sind ungetestet. Prüfdetails stehen in `PRUEFUNG.json` und `LIESMICH.txt`. Die aktive Echtzeit-Skill-Hotbar bleibt offen.
+Für Koop müssen alle Teilnehmenden **0.1.51 / Protokoll 54** verwenden – bitte alle aktualisieren, auch 0.1.50 ist inkompatibel. Linux ist experimentell; nativer Linux-Start und Internet/EOS auf zwei echten PCs sind ungetestet. Prüfdetails stehen in `PRUEFUNG.json` und `LIESMICH.txt`.
 
 ## Installation
 
@@ -30,9 +33,9 @@ Für Koop müssen alle Teilnehmenden **0.1.50 / Protokoll 52** verwenden. Älter
 
 Alle Details zur jeweiligen Version, zur Steuerung und zu bekannten Grenzen stehen in der `LIESMICH.txt` im Paket.
 
-**Steam Deck:** In Steam unter *Nicht-Steam-Spiel hinzufügen* die Windows-`Sparkz in the Dust.exe` einbinden und den Windows-Build mit Proton starten. In 0.1.50 ist die integrierte Gamepad-Bildschirmtastatur weiter verbessert (A Eingabe, B Löschen, Y Groß-/Kleinschreibung, Start Bestätigen). In den Einstellungen gibt es die Anzeige-Optionen *Pixelgenau (Letterbox)* (480×270 in ganzen Stufen) und *Bildschirm füllen*; auf 1280×800 (16:10) wird *Bildschirm füllen* automatisch vorgeschlagen.
+**Steam Deck:** In Steam unter *Nicht-Steam-Spiel hinzufügen* die Windows-`Sparkz in the Dust.exe` einbinden und den Windows-Build mit Proton starten. In 0.1.51 ist die integrierte Gamepad-Bildschirmtastatur weiter verbessert (A Eingabe, B Löschen, Y Groß-/Kleinschreibung, Start Bestätigen). In den Einstellungen gibt es die Anzeige-Optionen *Pixelgenau (Letterbox)* (480×270 in ganzen Stufen) und *Bildschirm füllen*; auf 1280×800 (16:10) wird *Bildschirm füllen* automatisch vorgeschlagen.
 
-Der exportierte Playtest 0.1.50 enthält **Windows x64 und Linux x64**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
+Der exportierte Playtest 0.1.51 enthält **Windows x64 und Linux x64**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
 
 ## Koop
 
@@ -42,11 +45,11 @@ Es gibt Koop für 2–4 Spieler.
 - **Online mit EOS:** Der Host erstellt eine Sitzung und teilt seinen achtstelligen Einladungscode (erneutes Anklicken kopiert den Code). Mitspieler geben den Code ein und treten bei. Der Host startet danach mit *Base betreten*.
 - **LAN/IP** bleibt zusätzlich verfügbar (Spielport UDP 28730).
 - Wenn der Host die Sitzung beendet, endet sie für alle. Es gibt keinen Hostwechsel und keinen späteren Einstieg.
-- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Alle brauchen 0.1.50 / Protokoll 52.** 0.1.49 und ältere Builds sind inkompatibel.
+- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Alle brauchen 0.1.51 / Protokoll 54.** 0.1.50 und ältere Builds sind inkompatibel.
 
 Welche Versionen zusammenpassen, steht in den Release-Notes und im [CHANGELOG](CHANGELOG.md).
 
-## Steuerung (Standard in 0.1.50)
+## Steuerung (Standard in 0.1.51)
 
 Die Tasten sind in den Einstellungen änderbar (Titelmenü > Einstellungen > Tastenbelegung; im Spiel auch über Charakter/Inventar).
 
@@ -71,7 +74,8 @@ Die Tasten sind in den Einstellungen änderbar (Titelmenü > Einstellungen > Tas
 | --- | --- |
 | Angriff | Linksklick oder Leertaste |
 | Schildblock | Rechte Maustaste |
-| Schildstoß | G |
+| Stoß (mit Schild stärker, ohne Schild schwächer) | G |
+| Echtzeit-Skills (Slots 1–4) | 1 / 2 / 3 / 4; Controller: LB halten + A/B/X/Y |
 | Aufladen | Q |
 | Ausweichen | Strg |
 | Nachladen | R |
@@ -167,7 +171,7 @@ Die folgende Liste gilt für Playtest **0.1.43**. Neu sind die integrierte Gamep
 ### Audio und Technik
 
 - Soundeffekte von JDSherbert (Pixel Game Essentials SFX Pack); Atmosphärenklänge sind prozedural erstellt.
-- Windows-x64-Playtest, exportiert mit Godot 4.7.2. Eigenes App-Icon, Dateiversion 0.1.50.0. Godot, Steam und der Epic Games Launcher müssen nicht separat installiert werden.
+- Windows-x64-Playtest, exportiert mit Godot 4.7.2. Eigenes App-Icon, Dateiversion 0.1.51.0. Godot, Steam und der Epic Games Launcher müssen nicht separat installiert werden.
 - Die gezielten Feedbackprüfungen umfassen Skill-Freischaltungen und Speicherung, EN und Flucht, die Auftragskette, unabhängige Ausstellungen und Koop-Quartiere. Die exportierte Windows-EXE besteht die Kamera-, Außenwelt- und Dungeonprüfung; getrennte Release-Host-/Gastprozesse bestehen gemeinsame Gebietswechsel. Internet/EOS auf zwei echten PCs und nativer Linux-Start bleiben ungetestet.
 
 ## Prüfsumme
@@ -175,7 +179,7 @@ Die folgende Liste gilt für Playtest **0.1.43**. Neu sind die integrierte Gamep
 Auf der Release-Seite liegt `SHA256SUMS.txt` für beide ZIPs. Vergleiche die passende Zeile mit:
 
 ```powershell
-Get-FileHash .\Sparkz_in_the_Dust_Playtest_0.1.50_*.zip -Algorithm SHA256
+Get-FileHash .\Sparkz_in_the_Dust_Playtest_0.1.51_*.zip -Algorithm SHA256
 ```
 
 Jedes entpackte Paket enthält außerdem `FILES.sha256`, `BUILD.json` und `PRUEFUNG.json`.
