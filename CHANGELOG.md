@@ -8,6 +8,21 @@ Numerische Dateiversionen (`0.1.x`) gibt es erst ab dem Paket **Lebendige Ausrü
 
 Quellen sind die lokalen Playtest-Pakete unter `releases/` (jeweils `LIESMICH.txt`, `BUILD.json`, gelegentlich `AENDERUNGEN.txt`), die zugehörigen Zip-Prüfsummen, das lokale Projekt-Git und – für 0.1.40 – das GitHub-Release `v0.1.40`. Daten ohne Uhrzeit stammen aus dem in der Quelle genannten Kalendertag. Uhrzeiten sind in **Europe/Warsaw**, sofern eine Zeitangabe vorliegt.
 
+## [0.1.52] – 2026-11-28
+
+### Neu
+- Skill-System Phase 2: alle 38 Echtzeit-Skills mit eigenen Effekten und Trefferzonen.
+- Zentrales Container-HUD mit Zerstört-Zustand und GEFALLEN-Bildschirm; Tastenanzeige folgt Tastatur/Controller und Tastenbelegung.
+
+### Verbessert
+- Wurzelpakt ist eine Heilzone, Stützrahmen wurzelt, Rettungsgriff belebt wieder (nicht im PvP), Zielmarke gibt +25 % Krit.
+- Koop-Protokoll 55; keine gemischten Sitzungen mit älteren Builds (auch nicht mit 0.1.51).
+
+### Prüfgrenzen
+- Nur Skript-Audit und Exportprüfung (lokaler Host/Gast); weitere Tests übernehmen die Tester.
+- Nicht geprüft: visuelle Skill-Effekte, freie Kamera zusammen mit dem HUD, Koop im echten Kampf mit HUD.
+- Linux-Build experimentell, nativer Linux-Start ungetestet; echter Zwei-PC-Internet-/EOS-Test steht aus.
+
 ## [0.1.51] – 2026-11-28
 
 ### Neu
