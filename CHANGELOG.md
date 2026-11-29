@@ -8,6 +8,22 @@ Numerische Dateiversionen (`0.1.x`) gibt es erst ab dem Paket **Lebendige Ausrü
 
 Quellen sind die lokalen Playtest-Pakete unter `releases/` (jeweils `LIESMICH.txt`, `BUILD.json`, gelegentlich `AENDERUNGEN.txt`), die zugehörigen Zip-Prüfsummen, das lokale Projekt-Git und – für 0.1.40 – das GitHub-Release `v0.1.40`. Daten ohne Uhrzeit stammen aus dem in der Quelle genannten Kalendertag. Uhrzeiten sind in **Europe/Warsaw**, sofern eine Zeitangabe vorliegt.
 
+## [0.1.53] – 2026-11-29
+
+### Neu
+- Größere Open World (160 × 90 m) mit Abtrünnigen-Lager, sechs Gegnern und einmaliger Beute.
+- Zehn zerstörbare Objekte, vier erntbare Pflanzen und fünf durchsuchbare Möbel mit persistentem Zustand und Beute.
+- Vier modulare Abtrünnigen-Rüstungssätze mit 2/4/6-Boni.
+- Bisher fertiggestellte Platinen-, Schalt- und Batterierätsel, einschließlich Timer.
+
+### Verbessert
+- Körperanimationen für Bewegung und Kampf.
+- Hostautorität und Schutz vor doppelter Umgebungsbeute; Koop-Protokoll 68.
+
+### Prüfgrenzen
+- Technische Komponenten-, Speicher- und lokale Host/Gast-Prüfungen; genaue Exportnachweise im Paket.
+- Kein nativer Linux-Lauf, kein Zwei-PC-Internet-/EOS-Test und keine vollständige visuelle Spielabnahme.
+
 ## [0.1.52] – 2026-11-28
 
 ### Neu

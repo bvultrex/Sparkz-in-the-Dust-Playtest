@@ -8,16 +8,16 @@ Dies ist das öffentliche Playtest-Repository. Hier liegen die spielbaren Window
 
 **[Neueste Playtest-Version herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/latest)**
 
-Aktuell veröffentlicht: **Playtest 0.1.52** (28.11.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 55). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
+Aktuell veröffentlicht: **Playtest 0.1.53** (29.11.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 68). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
 
-## Neu in 0.1.52
+## Neu in 0.1.53
 
-- **Skill-System Phase 2:** alle 38 Echtzeit-Skills haben jetzt eigene Effekte und eigene Trefferzonen.
-- **Wurzelpakt** ist eine echte Heilzone, **Stützrahmen** wurzelt Gegner fest, **Rettungsgriff** belebt Mitspieler wieder (nicht im PvP), **Zielmarke** gibt +25 % kritische Trefferchance.
-- **Neues zentrales Container-HUD:** LP-Tank, EN, vier Skill-Slots mit Abklingzeit und Tastenanzeige (1–4 bzw. LB halten + A/B/X/Y, folgt der eigenen Tastenbelegung). Bei 0 LP zerbricht das HUD und der **GEFALLEN**-Bildschirm erscheint; nach dem Bestätigen folgt der normale Respawn.
-- Alle Änderungen aus 0.1.51 bleiben enthalten (Echtzeit-Skills, freie Kamera, Inventar-Raster, PvP-Skillschaden 60 %).
+- Open World auf **160 × 90 Meter** erweitert: feindliches Abtrünnigen-Lager mit sechs Gegnern, Gebäuden und einmaliger Lagerbeute.
+- **19 interaktive Objekte:** zehn zerstörbare Behälter/Schrotthaufen, vier erntbare Pflanzen und fünf durchsuchbare Möbel. Zustand und Beute bleiben gespeichert.
+- Vier neue Abtrünnigen-Rüstungssätze mit sechs Teilen und 2/4/6-Boni.
+- Verbesserte Körperanimationen und die bisher eingebauten Platinen-, Schalt- und Batterierätsel. Weitere Rätsel sind vorerst zurückgestellt.
 
-Koop geht nur, wenn alle Teilnehmenden **0.1.52 / Protokoll 55** haben – auch 0.1.51 ist inkompatibel. Für diese Version liefen nur der Skript-Audit und die Exportprüfung mit lokalem Host/Gast. **Nicht geprüft:** die visuellen Skill-Effekte, freie Kamera zusammen mit dem HUD und Koop im echten Kampf mit HUD; außerdem nativer Linux-Start und Internet/EOS auf zwei echten PCs. Prüfdetails stehen in `PRUEFUNG.json` und `LIESMICH.txt`.
+Alle brauchen **0.1.53 / Protokoll 68**. Technisch geprüft sind Lager, Sammelobjekte und Speicherung einschließlich lokalem Host/Gast sowie die Rüstungsregistrierung. Die Exportprüfungen sind in `PRUEFUNG.json` dokumentiert. Kein nativer Linux-Lauf, kein Zwei-PC-Internet-/EOS-Test und keine vollständige visuelle Spielabnahme.
 
 ## Installation
 
@@ -41,7 +41,7 @@ Es gibt Koop für 2–4 Spieler.
 - **Online mit EOS:** Der Host erstellt eine Sitzung und teilt seinen achtstelligen Einladungscode (erneutes Anklicken kopiert den Code). Mitspieler geben den Code ein und treten bei. Der Host startet danach mit *Base betreten*.
 - **LAN/IP** bleibt zusätzlich verfügbar (Spielport UDP 28730).
 - Wenn der Host die Sitzung beendet, endet sie für alle. Es gibt keinen Hostwechsel und keinen späteren Einstieg.
-- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Alle brauchen 0.1.52 / Protokoll 55.** 0.1.51 und ältere Builds sind inkompatibel.
+- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Alle brauchen 0.1.53 / Protokoll 68.** 0.1.51 und ältere Builds sind inkompatibel.
 
 Welche Versionen zusammenpassen, steht in den Release-Notes und im [CHANGELOG](CHANGELOG.md).
 
