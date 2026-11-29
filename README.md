@@ -8,16 +8,18 @@ Dies ist das öffentliche Playtest-Repository. Hier liegen die spielbaren Window
 
 **[Neueste Playtest-Version herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/latest)**
 
-Aktuell veröffentlicht: **Playtest 0.1.53** (29.11.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 68). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
+Aktuell veröffentlicht: **Playtest 0.1.54** (29.11.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 70). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
 
-## Neu in 0.1.53
+## Neu in 0.1.54
 
-- Open World auf **160 × 90 Meter** erweitert: feindliches Abtrünnigen-Lager mit sechs Gegnern, Gebäuden und einmaliger Lagerbeute.
-- **19 interaktive Objekte:** zehn zerstörbare Behälter/Schrotthaufen, vier erntbare Pflanzen und fünf durchsuchbare Möbel. Zustand und Beute bleiben gespeichert.
-- Vier neue Abtrünnigen-Rüstungssätze mit sechs Teilen und 2/4/6-Boni.
-- Verbesserte Körperanimationen und die bisher eingebauten Platinen-, Schalt- und Batterierätsel. Weitere Rätsel sind vorerst zurückgestellt.
+- **20 feste Jagdpunkte** decken alle Gegnertypen ab. Respawns werden beim nächsten Tag/Nacht-Wechsel freigegeben; Abstandsschutz bleibt aktiv.
+- Im Bett Tag und Nacht wechseln. Im Koop müssen **alle Spieler gleichzeitig im eigenen Bett liegen**. Bewegung oder E beendet die Bereitschaft.
+- **Fünf Guns for Hire** mit eigener Kampf-KI, Preisen und Levelvoraussetzungen für Rostöde und Echtzeit-Dungeons.
+- **Vier aktive Partyplätze insgesamt**, inklusive Mitspielern. Begleiter können im Lager warten und kostenlos wieder mitgenommen werden; Entlassen beendet den Vertrag.
+- **Ruß als natives 3D-Modell mit Maulkorb-Atemschutz und Filter.** Beim Streicheln hockt sich die Figur zum Hund und reicht ihm die Hand. 0NK3L beugt sich aus dem Fahrgestell vor.
+- Abtrünnige fallen nach tödlichem Treffer als Ragdoll. Loot-Popup mit Icons/Tooltips, sichtbare Schalterzustände und greifbare Batterien.
 
-Alle brauchen **0.1.53 / Protokoll 68**. Technisch geprüft sind Lager, Sammelobjekte und Speicherung einschließlich lokalem Host/Gast sowie die Rüstungsregistrierung. Die Exportprüfungen sind in `PRUEFUNG.json` dokumentiert. Kein nativer Linux-Lauf, kein Zwei-PC-Internet-/EOS-Test und keine vollständige visuelle Spielabnahme.
+Alle brauchen **0.1.54 / Protokoll 70**. Export- und lokale Host/Gast-Prüfungen stehen in `PRUEFUNG.json`. Kein nativer Linux-Lauf, kein Zwei-PC-Internet-/EOS-Test und keine vollständige visuelle Spielabnahme. Die optionale rundenbasierte Kampfansicht erhält keine zusätzlichen KI-Züge.
 
 ## Installation
 
@@ -31,7 +33,7 @@ Alle Details zur jeweiligen Version, zur Steuerung und zu bekannten Grenzen steh
 
 **Steam Deck:** In Steam unter *Nicht-Steam-Spiel hinzufügen* die Windows-`Sparkz in the Dust.exe` einbinden und den Windows-Build mit Proton starten. In 0.1.52 ist die integrierte Gamepad-Bildschirmtastatur weiter verbessert (A Eingabe, B Löschen, Y Groß-/Kleinschreibung, Start Bestätigen). In den Einstellungen gibt es die Anzeige-Optionen *Pixelgenau (Letterbox)* (480×270 in ganzen Stufen) und *Bildschirm füllen*; auf 1280×800 (16:10) wird *Bildschirm füllen* automatisch vorgeschlagen.
 
-Der exportierte Playtest 0.1.52 enthält **Windows x64 und Linux x64**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
+Der exportierte Playtest 0.1.54 enthält **Windows x64 und Linux x64**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
 
 ## Koop
 
@@ -41,7 +43,7 @@ Es gibt Koop für 2–4 Spieler.
 - **Online mit EOS:** Der Host erstellt eine Sitzung und teilt seinen achtstelligen Einladungscode (erneutes Anklicken kopiert den Code). Mitspieler geben den Code ein und treten bei. Der Host startet danach mit *Base betreten*.
 - **LAN/IP** bleibt zusätzlich verfügbar (Spielport UDP 28730).
 - Wenn der Host die Sitzung beendet, endet sie für alle. Es gibt keinen Hostwechsel und keinen späteren Einstieg.
-- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Alle brauchen 0.1.53 / Protokoll 68.** 0.1.51 und ältere Builds sind inkompatibel.
+- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Alle brauchen 0.1.54 / Protokoll 70.** 0.1.53 und ältere Builds sind inkompatibel.
 
 Welche Versionen zusammenpassen, steht in den Release-Notes und im [CHANGELOG](CHANGELOG.md).
 
