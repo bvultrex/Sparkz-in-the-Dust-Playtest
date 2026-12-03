@@ -8,14 +8,14 @@ Numerische Dateiversionen (`0.1.x`) gibt es erst ab dem Paket **Lebendige Ausrü
 
 Quellen sind die lokalen Playtest-Pakete unter `releases/` (jeweils `LIESMICH.txt`, `BUILD.json`, gelegentlich `AENDERUNGEN.txt`), die zugehörigen Zip-Prüfsummen, das lokale Projekt-Git und – für 0.1.40 – das GitHub-Release `v0.1.40`. Daten ohne Uhrzeit stammen aus dem in der Quelle genannten Kalendertag. Uhrzeiten sind in **Europe/Warsaw**, sofern eine Zeitangabe vorliegt.
 
-## [0.1.54] – 2026-11-29
+## [0.1.54] – 2026-12-03
 
 ### Neu
 - 20 feste Jagdpunkte für alle Gegnertypen, mit Respawn bei Tag/Nacht-Wechsel.
 - Bett beendet die Tagesphase; im Koop müssen alle verbundenen Spieler gleichzeitig im eigenen Bett liegen.
 - Fünf Guns for Hire mit Preisen, Levelvoraussetzungen und Echtzeit-Kampf-KI. Vier aktive Partyplätze inklusive Menschen.
 - Begleiter im Lager warten lassen und später kostenlos mitnehmen; Entlassen beendet den Vertrag.
-- Ruß als natives 3D-Modell mit Maulkorb-Atemschutz, Filter und animiertem Schwanz. Zugewandte Hockpose beim Streicheln.
+- Ruß als geriggtes Schäferhund-Modell mit Maulkorb-Atemschutz, Filter und animiertem Schwanz. Zugewandte Hockpose beim Streicheln.
 
 ### Verbessert
 - Tödliche Treffer lassen Abtrünnige mit Restimpuls als Ragdoll zusammenbrechen.

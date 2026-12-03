@@ -8,7 +8,7 @@ Dies ist das öffentliche Playtest-Repository. Hier liegen die spielbaren Window
 
 **[Neueste Playtest-Version herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/latest)**
 
-Aktuell veröffentlicht: **Playtest 0.1.54** (29.11.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 70). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
+Aktuell veröffentlicht: **Playtest 0.1.54** (03.12.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 70). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
 
 ## Neu in 0.1.54
 
@@ -16,7 +16,7 @@ Aktuell veröffentlicht: **Playtest 0.1.54** (29.11.2026, Windows x64 und experi
 - Im Bett Tag und Nacht wechseln. Im Koop müssen **alle Spieler gleichzeitig im eigenen Bett liegen**. Bewegung oder E beendet die Bereitschaft.
 - **Fünf Guns for Hire** mit eigener Kampf-KI, Preisen und Levelvoraussetzungen für Rostöde und Echtzeit-Dungeons.
 - **Vier aktive Partyplätze insgesamt**, inklusive Mitspielern. Begleiter können im Lager warten und kostenlos wieder mitgenommen werden; Entlassen beendet den Vertrag.
-- **Ruß als natives 3D-Modell mit Maulkorb-Atemschutz und Filter.** Beim Streicheln hockt sich die Figur zum Hund und reicht ihm die Hand. 0NK3L beugt sich aus dem Fahrgestell vor.
+- **Ruß als geriggtes Schäferhund-Modell mit Maulkorb-Atemschutz und Filter.** Beim Streicheln hockt sich die Figur zum Hund und reicht ihm die Hand. 0NK3L beugt sich aus dem Fahrgestell vor.
 - Abtrünnige fallen nach tödlichem Treffer als Ragdoll. Loot-Popup mit Icons/Tooltips, sichtbare Schalterzustände und greifbare Batterien.
 
 Alle brauchen **0.1.54 / Protokoll 70**. Export- und lokale Host/Gast-Prüfungen stehen in `PRUEFUNG.json`. Kein nativer Linux-Lauf, kein Zwei-PC-Internet-/EOS-Test und keine vollständige visuelle Spielabnahme. Die optionale rundenbasierte Kampfansicht erhält keine zusätzlichen KI-Züge.
