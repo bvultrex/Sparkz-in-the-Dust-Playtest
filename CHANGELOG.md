@@ -8,6 +8,22 @@ Numerische Dateiversionen (`0.1.x`) gibt es erst ab dem Paket **Lebendige Ausrü
 
 Quellen sind die lokalen Playtest-Pakete unter `releases/` (jeweils `LIESMICH.txt`, `BUILD.json`, gelegentlich `AENDERUNGEN.txt`), die zugehörigen Zip-Prüfsummen, das lokale Projekt-Git und – für 0.1.40 – das GitHub-Release `v0.1.40`. Daten ohne Uhrzeit stammen aus dem in der Quelle genannten Kalendertag. Uhrzeiten sind in **Europe/Warsaw**, sofern eine Zeitangabe vorliegt.
 
+## [0.1.56] – 2026-12-04
+
+- Zusammenhängende Rostöde auf 300 × 232 Meter vergrößert; Ringfilter und Zerlegehof Neun ohne Gebietswechsel.
+- Labyrinth mit Turm, NPCs, Gegnern, zwei Stromschaltern, Türplatine und einmaliger Beute.
+- Titan-Sentinel: drei Kampfphasen, begrenzte Drohnen, Bossmusik, GFX und Kamerabeben.
+- Gemeinsame Karte und Koop-Synchronisierung der neuen Inhalte; Protokoll 79.
+- Animierter Ladeindikator und cineastischer Logo-Reveal.
+- Prüfgrenzen: ungefähr 27–32 FPS in der lokalen Gesamtsimulation; kein nativer Linux- oder Zwei-PC-Internet-Test.
+
+## [0.1.55] – 2026-12-03
+
+- Global abgestufte Dither-Schatten; korrigierte Schatten auf Open-World-Terrain und Objekten.
+- Überarbeiteter Lageraufbau und Ladeübergang in die Rostöde.
+- Alle aktiven zufälligen Dungeon-Ausrüstungspools einschließlich Relikten auch in der Open World.
+- Koop-Protokoll 74; Windows- und lokale Host/Gast-Prüfungen, Linux experimentell.
+
 ## [0.1.54] – 2026-12-03
 
 ### Neu

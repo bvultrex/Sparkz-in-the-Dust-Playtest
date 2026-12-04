@@ -8,18 +8,19 @@ Dies ist das öffentliche Playtest-Repository. Hier liegen die spielbaren Window
 
 **[Neueste Playtest-Version herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/latest)**
 
-Aktuell veröffentlicht: **Playtest 0.1.54** (03.12.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 70). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Eine Übersicht steht im [CHANGELOG.md](CHANGELOG.md).
+Aktuell veröffentlicht: **Playtest 0.1.56** (04.12.2026, Windows x64 und experimentelles Linux x64, Koop-Protokoll 79). Auf der Release-Seite unter *Assets* die passende `.zip` wählen. Ältere Pakete stehen unter [Releases](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases). Details im [CHANGELOG](CHANGELOG.md).
 
-## Neu in 0.1.54
+## Neu in 0.1.56
 
-- **20 feste Jagdpunkte** decken alle Gegnertypen ab. Respawns werden beim nächsten Tag/Nacht-Wechsel freigegeben; Abstandsschutz bleibt aktiv.
-- Im Bett Tag und Nacht wechseln. Im Koop müssen **alle Spieler gleichzeitig im eigenen Bett liegen**. Bewegung oder E beendet die Bereitschaft.
-- **Fünf Guns for Hire** mit eigener Kampf-KI, Preisen und Levelvoraussetzungen für Rostöde und Echtzeit-Dungeons.
-- **Vier aktive Partyplätze insgesamt**, inklusive Mitspielern. Begleiter können im Lager warten und kostenlos wieder mitgenommen werden; Entlassen beendet den Vertrag.
-- **Ruß als geriggtes Schäferhund-Modell mit Maulkorb-Atemschutz und Filter.** Beim Streicheln hockt sich die Figur zum Hund und reicht ihm die Hand. 0NK3L beugt sich aus dem Fahrgestell vor.
-- Abtrünnige fallen nach tödlichem Treffer als Ragdoll. Loot-Popup mit Icons/Tooltips, sichtbare Schalterzustände und greifbare Batterien.
+- **Zusammenhängende Open World mit 300 × 232 Metern:** Ringfilter und Titan-Schrottplatz sind zu Fuß ohne Gebietswechsel erreichbar.
+- Labyrinth, NPCs, Gegner und Späherturm; zwei Stromschalter versorgen die Türplatine, oben wartet einmalige Beute.
+- Titan-Sentinel mit drei Phasen, begrenzten Drohnen, Angriffs-GFX, Kamerabeben und Bossmusik.
+- Aktualisierte Weltkarte und Verbindungswege; geteilte Höhen-, Tür- und Bosszustände im Koop.
+- Animierter Ladeindikator und cineastischer Logo-Reveal; globale Dither-Schatten und frühere Party-/Lagerfunktionen bleiben erhalten.
 
-Alle brauchen **0.1.54 / Protokoll 70**. Export- und lokale Host/Gast-Prüfungen stehen in `PRUEFUNG.json`. Kein nativer Linux-Lauf, kein Zwei-PC-Internet-/EOS-Test und keine vollständige visuelle Spielabnahme. Die optionale rundenbasierte Kampfansicht erhält keine zusätzlichen KI-Züge.
+Alle Mitspieler brauchen **0.1.56 / Protokoll 79**. Vollständig in einen neuen Ordner entpacken. Leistung derzeit etwa 27–32 FPS auf der lokal geprüften RTX A4500; weitere Optimierung bleibt offen. Linux ist experimentell, kein nativer Linux- oder Zwei-PC-Internet-/EOS-Test.
+
+[Technisches Handoff für Grok](HANDOFF_GROK_0.1.56.md)
 
 ## Installation
 
@@ -33,7 +34,7 @@ Alle Details zur jeweiligen Version, zur Steuerung und zu bekannten Grenzen steh
 
 **Steam Deck:** In Steam unter *Nicht-Steam-Spiel hinzufügen* die Windows-`Sparkz in the Dust.exe` einbinden und den Windows-Build mit Proton starten. In 0.1.52 ist die integrierte Gamepad-Bildschirmtastatur weiter verbessert (A Eingabe, B Löschen, Y Groß-/Kleinschreibung, Start Bestätigen). In den Einstellungen gibt es die Anzeige-Optionen *Pixelgenau (Letterbox)* (480×270 in ganzen Stufen) und *Bildschirm füllen*; auf 1280×800 (16:10) wird *Bildschirm füllen* automatisch vorgeschlagen.
 
-Der exportierte Playtest 0.1.54 enthält **Windows x64 und Linux x64**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
+Der exportierte Playtest 0.1.56 enthält **Windows x64 und Linux x64**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
 
 ## Koop
 
