@@ -8,6 +8,14 @@ Numerische Dateiversionen (`0.1.x`) gibt es erst ab dem Paket **Lebendige Ausrü
 
 Quellen sind die lokalen Playtest-Pakete unter `releases/` (jeweils `LIESMICH.txt`, `BUILD.json`, gelegentlich `AENDERUNGEN.txt`), die zugehörigen Zip-Prüfsummen, das lokale Projekt-Git und – für 0.1.40 – das GitHub-Release `v0.1.40`. Daten ohne Uhrzeit stammen aus dem in der Quelle genannten Kalendertag. Uhrzeiten sind in **Europe/Warsaw**, sofern eine Zeitangabe vorliegt.
 
+## [0.1.57] – 2026-12-04
+
+- Motorradbau aus neun Teilen, Lager-Workshop, Fahreranimationen und Begleiter-Konvoi.
+- Asphaltstraßen, Straßen-Deko und Fahrzeugwracks.
+- Render-/Simulationsoptimierungen und Windows Vulkan Mobile; 60 FPS bleiben ein Ziel.
+- Android ARM64 Touch-Vorschau: zwei Sticks, A/B/X/Y, antippbare Skill-Felder.
+- Koop-Protokoll81. Android ohne eingerichteten EOS-Internet-Koop; Linux und mobile Geräte haben eigene Prüfgrenzen.
+
 ## [0.1.56] – 2026-12-04
 
 - Zusammenhängende Rostöde auf 300 × 232 Meter vergrößert; Ringfilter und Zerlegehof Neun ohne Gebietswechsel.
