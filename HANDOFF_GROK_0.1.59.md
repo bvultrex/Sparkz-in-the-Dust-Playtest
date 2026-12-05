@@ -1,0 +1,15 @@
+# Grok handoff — Sparkz Playtest 0.1.59
+
+2026-12-05, Europe/Warsaw. Source branch codex/open-world-rostoede; public repository contains playable packages and documentation. Previous public build 0.1.58/protocol82; this build 0.1.59/protocol85, EOS bucket CHOBUTAI-85-. All peers update together. Exact build source commit is in BUILD.json.
+
+Includes source commits 99be37d0 (healing, projection, trading, pause UI), a2c8bdfd (duel recovery/equalization, guest shops, tyre forces), b0583402 (camp respawns, battery grips, circuit cabinets, physical vehicle ejection and jump ramp). Detailed native proofs: docs/coop-playtest-fixes-2026-12-05/, docs/coop-world-driving-2026-12-05/, docs/world-vehicle-followup-2026-12-05/.
+
+Trade is a host-validated two-party exchange with inventory recheck, persisted host journal and recipient receipts for retry idempotency. Optional trade_journal save field defaults empty; this is not protection against copied/manipulated offline saves. Shop expenses update each participant's shared-income offset. Arena equalization is a fixed combat-only Level20 preset, not a respec of the saved character. Equipment itself is retained.
+
+Camp sentries join the persistent cycle-spawn catalog (26 sockets total). One-time quest flags remain set. Old cleared camps receive one migration deadline, not a refreshed delay on every visit. Batteries retain sweep checks and transaction saves while selecting free grip sides more generously. Five native cabinets represent existing Rostöde puzzle locations; existing tower-door terminal remains.
+
+Motorcycle movement uses planar tyre forces; drift is gas+rear-brake+direction, with steering latched relative to the bike. Host detects swept 48x20 capsules and relative closing speed; mild bumps do not eject. Reliable launch events create native full humanoid ragdolls, or whole-body fallback for other rigs. Grounded recovery re-enables inputs after lying and a brief recovery motion. Crash causes no extra HP damage. Local floor plane/launch wall clipping is not universal 3D terrain collision. Jump ramp at (80,94)m faces east, ballistic flight at gravity9.81, air state in snapshots, no airborne dismount, native deck collider for ragdolls.
+
+Three native local players validated HP travel, shops, balanced loot duel/return, trade and replicated crashes with spectator isolation. No Internet/EOS two-PC or new Android-device acceptance inferred. Existing Android signing key, package ID and mobile controls remain; versionCode15900. Linux has no native execution test here. No stable60FPS claim. Old world-spawn fixture retains five ObjectDB-exit warnings; not claimed fixed.
+
+Pre-existing uncommitted project comment removals, shared-atlas import metadata, unrelated audit/image changes and editor-only arena_enemy_actor/titan_encounter formatting are retained; not silently reverted. Packaging records selected source-worktree deviations. Build helpers end in _0159.py. Do not copy EOS configuration or signing keys into public documentation.

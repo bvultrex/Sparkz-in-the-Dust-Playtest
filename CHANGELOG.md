@@ -8,6 +8,20 @@ Numerische Dateiversionen (`0.1.x`) gibt es erst ab dem Paket **Lebendige Ausrü
 
 Quellen sind die lokalen Playtest-Pakete unter `releases/` (jeweils `LIESMICH.txt`, `BUILD.json`, gelegentlich `AENDERUNGEN.txt`), die zugehörigen Zip-Prüfsummen, das lokale Projekt-Git und – für 0.1.40 – das GitHub-Release `v0.1.40`. Daten ohne Uhrzeit stammen aus dem in der Quelle genannten Kalendertag. Uhrzeiten sind in **Europe/Warsaw**, sofern eine Zeitangabe vorliegt.
 
+## [0.1.59] - 2026-12-05
+
+### Geändert
+- Koop-LP und Heilung bleiben bei Reisen erhalten; Bewegungssperren nach Beuteduellen werden aufgehoben.
+- Angriffsprojektion, ESC-Menü, nicht pausierende normale Menüs und gemeinsame Level-20-Beuteduelle.
+- Bestätigter Itemtausch; Lagerhandel und Versorgung für alle Teilnehmer; seltenheitsabhängige Beuteabfrage.
+- Abtrünnigen-Respawns, zuverlässigere Batteriegriffe, sichtbare Platinen-Schaltkästen und korrigierte Fundamentüberlagerung.
+- Motorrad-Schlupf/Drifts, physische Fahrerabwürfe bei kräftigen Kollisionen und optionale Sprungrampe mit tempoabhängiger Airtime.
+- Desktop-Koop-Protokoll 85; alle Mitspieler gemeinsam aktualisieren. Android-VersionCode 15900.
+
+### Prüfung und Grenzen
+- Native lokale Dreispielerprüfungen für Reise/LP, Beuteduell-Rückkehr, Shops, Tausch und replizierte Ragdoll-Abwürfe.
+- Pakete und tatsächlicher Windows-Export werden vor Veröffentlichung geprüft. Keine neue Android-Geräte-, native Linux- oder Zwei-PC-Internetrelay-Abnahme; kein 60-FPS-Versprechen.
+
 ## [0.1.58] – 2026-12-05
 
 PC-Interface mit mehr Platz; korrigierte Eingangsanläufe, Gebäude-Lore und Wegweiser. Gruppenbezogene Gegner-Ruhebereiche, erste Deko-Streamingstufe und gestaffelter Welt-/Gegneraufbau. Lokale Ladepause weiter verkürzt; stabile60FPS bleiben offen. Koop-Protokoll82: alle gemeinsam aktualisieren. Windows/Linux und Android-ARM64-Vorschau; keine neue Android-Geräte- oder Linux-Abnahme.
