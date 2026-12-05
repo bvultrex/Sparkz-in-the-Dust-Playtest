@@ -8,6 +8,10 @@ Numerische Dateiversionen (`0.1.x`) gibt es erst ab dem Paket **Lebendige Ausrü
 
 Quellen sind die lokalen Playtest-Pakete unter `releases/` (jeweils `LIESMICH.txt`, `BUILD.json`, gelegentlich `AENDERUNGEN.txt`), die zugehörigen Zip-Prüfsummen, das lokale Projekt-Git und – für 0.1.40 – das GitHub-Release `v0.1.40`. Daten ohne Uhrzeit stammen aus dem in der Quelle genannten Kalendertag. Uhrzeiten sind in **Europe/Warsaw**, sofern eine Zeitangabe vorliegt.
 
+## [0.1.58] – 2026-12-05
+
+PC-Interface mit mehr Platz; korrigierte Eingangsanläufe, Gebäude-Lore und Wegweiser. Gruppenbezogene Gegner-Ruhebereiche, erste Deko-Streamingstufe und gestaffelter Welt-/Gegneraufbau. Lokale Ladepause weiter verkürzt; stabile60FPS bleiben offen. Koop-Protokoll82: alle gemeinsam aktualisieren. Windows/Linux und Android-ARM64-Vorschau; keine neue Android-Geräte- oder Linux-Abnahme.
+
 ## [0.1.57] – 2026-12-04
 
 - Motorradbau aus neun Teilen, Lager-Workshop, Fahreranimationen und Begleiter-Konvoi.

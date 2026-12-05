@@ -1,0 +1,17 @@
+# Grok handoff — Sparkz Playtest 0.1.58
+
+Date: 2026-12-05 Europe/Warsaw. Private source branch codex/open-world-rostoede. Public repository contains packages and documentation, not the complete source. Previous public build 0.1.57/protocol81; this build 0.1.58/protocol82, EOS bucket CHOBUTAI-82-. All peers update together. Exact source commit is in BUILD.json.
+
+New: 640×360 PC UI with separate world raster, improved entrance alignment, three building/lore pilots, west-route connection and seven direction signs. Four party slots remain unchanged. Healthy distant home enemies suspend idle motion queries; active combat, injured/status actors and bosses stay awake. First real static streaming covers 343 noninteractive OD/OWF placements in 29 cells: 60m load, 84m keep, 4s release, union of humans and active hirelings. Stable anchors/collisions/gameplay remain resident. Buildings, roads, terrain, labyrinth and Titan are not distance-streamed.
+
+The initial expansion build is split into authored sections/individual roads. Normal enemies and five Ringfilter guards are prepared across frames for Solo and authoritative host. Pause/transition guards block simulation while partial. Cancellation checks prevent inserting actors after teardown. Guest initial snapshot spawning remains synchronous. No new runtime RPC or save schema, but protocol82 separates this release from the old behavior.
+
+Source: world_activity.gd, world_static_stream.gd, open_world.gd, open_world_expansion.gd, region_loading.gd, dungeon_realtime.gd, open_world_extended_expedition.gd, ring_filter_expedition.gd, solo_arena.gd, arena_combat.gd, coop.gd. Source-based world review and native proofs: docs/world-layout-review-2026-12-05/. Latest scoped sources before release preparation: 9fab4c5f, afd1f1fb, db73881a, f94da4ca.
+
+Native checks passed before packaging: 2363 static-lifecycle checks; independent ENet players plus hirelings; motorcycle streaming ride at7.2m/s; load/cancel/return stability. Actor comparison:18 checks,39 identical actors including player+3, saved HP73 preserved. Host disconnect during partial actor construction restores both lobbies with zero orphan nodes. Old spawn fixture still emits five ObjectDB-exit warnings on abrupt test shutdown; not a new leak-free claim.
+
+Performance limits: same-machine first-entry sample roughly2.65s→1.02s→0.52s maximum frame; total loading roughly10s. These are bounded first entries per process, not cold-disk/device guarantees. More intermediate load frames can increase P95. No stable60FPS, GPU/VRAM leak or whole-world streaming claim. Titan rig and guest first snapshot are the next large atomic work items.
+
+Build: Godot4.7.2; Windows Vulkan Mobile/OpenGL fallback, Linux Compatibility. Android ARM64 signed debug preview, existing two-stick/ABXY/tap-skill controls. No acceptance on the S20+ for this APK, no configured Android EOS internet credentials, no two-PC internet relay test, no native Linux execution. Existing desktop EOS client config is packaged as before; signing keys remain local.
+
+The worktree already contained editor-only formatting in arena_enemy_actor.gd/titan_encounter.gd, project comment removals, and shared-atlas import metadata changes. They are preserved, not silently reverted; BUILD/PRUEFUNG records source and selected worktree deviations. Unrelated audit files/images are not source release changes. Build helpers: tools/build_playtest_0158.py, verify_playtest_0158.py, package_playtest_0158.py, verify_release_0158.py.

@@ -6,21 +6,21 @@ Dies ist das öffentliche Playtest-Repository. Hier liegen die spielbaren Window
 
 ## Download
 
-**[Playtest 0.1.57 herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/tag/v0.1.57)**
+**[Playtest 0.1.58 herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/tag/v0.1.58)**
 
-Windows x64, experimentelles Linux x64 und eine **Android-ARM64-Touch-Vorschau**. Auf der Release-Seite unter Assets die passende ZIP beziehungsweise APK wählen. Desktop-Koop: **0.1.57 / Protokoll 81** für alle Mitspieler.
+Windows x64, experimentelles Linux x64 und eine **Android-ARM64-Touch-Vorschau**. Auf der Release-Seite unter Assets die passende ZIP beziehungsweise APK wählen. Desktop-Koop: **0.1.58 / Protokoll 82** für alle Mitspieler.
 
-## Neu in 0.1.57
+## Neu in 0.1.58
 
-- Kurier-Motorrad aus neun Einzelteilen/acht Baugruppen; Zusammenbau und Verwaltung im Lager-Workshop, Fahreranimationen und Begleiter-Konvoi.
-- Aufgebrochene Asphaltstraßen mit Deko und Fahrzeugwracks.
-- Gemeinsam genutzte Dither-Shader, weniger Render-/Physik-Aktualisierungen und schnellere Navigation. Windows nutzt Vulkan Mobile mit OpenGL-Fallback; stabile 60 FPS sind noch kein flächendeckend erreichtes Ergebnis.
-- Android: zwei Touch-Sticks, A/B/X/Y und antippbare Skill-Felder; Controller bleibt verwendbar. Frühe Vorschau, noch keine vollständige Touch-Portierung aller Nebenaktionen.
-- Zusammenhängende Rostöde mit Ringfilter, Turm und dreiphasigem Titan bleibt enthalten.
+- Mehr Platz im PC-Interface: 640×360 UI-Grundfläche, unabhängiges Weltraster.
+- Verbesserte Open-World-Eingänge, drei Gebäude mit Details/Lore und Wegweiser zu den Erweiterungen.
+- Entfernte Gegner ruhen; statische Deko lädt um Spieler und Begleiter nach.
+- Welt- und Gegneraufbau werden beim Laden verteilt. Lokaler längster Erstladeframe zuletzt rund 0,52 Sekunden; weiterhin keine stabilen 60 FPS zugesichert.
+- Bestehendes Motorrad mit Werkstatt, zusammenhängende Rostöde, Ringfilter und dreiphasiger Titan sowie Android-Touch-Vorschau bleiben enthalten.
 
 Android: APK installieren, bei vorhandener privater Vorschau als Update. Links bewegen, rechts Kamera/Zielen; A Interaktion, B Ausweichen, X Angriff, Y Inventar. Keine eingerichtete EOS-Internet-Anmeldung auf Android. Android–Desktop-LAN, Handy-FPS und neue Touch-Steuerung sind noch auf echten Geräten zu prüfen. Der Start der ersten Controller-APK wurde auf einem Galaxy S20+ / Android13 bestätigt; das ist keine Abnahme dieser neuen APK.
 
-[Technisches Handoff für Grok](HANDOFF_GROK_0.1.57.md) · [Änderungshistorie](CHANGELOG.md)
+[Technisches Handoff für Grok](HANDOFF_GROK_0.1.58.md) · [Änderungshistorie](CHANGELOG.md)
 
 ## Installation
 
@@ -32,9 +32,9 @@ Android: APK installieren, bei vorhandener privater Vorschau als Update. Links b
 
 Alle Details zur jeweiligen Version, zur Steuerung und zu bekannten Grenzen stehen in der `LIESMICH.txt` im Paket.
 
-**Steam Deck:** In Steam unter *Nicht-Steam-Spiel hinzufügen* die Windows-`Sparkz in the Dust.exe` einbinden und den Windows-Build mit Proton starten. In 0.1.52 ist die integrierte Gamepad-Bildschirmtastatur weiter verbessert (A Eingabe, B Löschen, Y Groß-/Kleinschreibung, Start Bestätigen). In den Einstellungen gibt es die Anzeige-Optionen *Pixelgenau (Letterbox)* (480×270 in ganzen Stufen) und *Bildschirm füllen*; auf 1280×800 (16:10) wird *Bildschirm füllen* automatisch vorgeschlagen.
+**Steam Deck:** In Steam unter *Nicht-Steam-Spiel hinzufügen* die Windows-`Sparkz in the Dust.exe` einbinden und den Windows-Build mit Proton starten. In 0.1.52 ist die integrierte Gamepad-Bildschirmtastatur weiter verbessert (A Eingabe, B Löschen, Y Groß-/Kleinschreibung, Start Bestätigen). In den Einstellungen gibt es die Anzeige-Optionen *Pixelgenau (Letterbox)* (auf PC 640×360 in ganzen Stufen; Android weiterhin 480×270) und *Bildschirm füllen*; auf 1280×800 (16:10) wird *Bildschirm füllen* automatisch vorgeschlagen.
 
-Der Playtest 0.1.57 enthält **Windows x64, Linux x64 und Android ARM64 (Vorschau)**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
+Der Playtest 0.1.58 enthält **Windows x64, Linux x64 und Android ARM64 (Vorschau)**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
 
 ## Koop
 
@@ -44,7 +44,7 @@ Es gibt Koop für 2–4 Spieler.
 - **Online mit EOS:** Der Host erstellt eine Sitzung und teilt seinen achtstelligen Einladungscode (erneutes Anklicken kopiert den Code). Mitspieler geben den Code ein und treten bei. Der Host startet danach mit *Base betreten*.
 - **LAN/IP** bleibt zusätzlich verfügbar (Spielport UDP 28730).
 - Wenn der Host die Sitzung beendet, endet sie für alle. Es gibt keinen Hostwechsel und keinen späteren Einstieg.
-- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Desktop: alle brauchen 0.1.57 / Protokoll 81.** Builds mit abweichendem Protokoll sind inkompatibel. Android-Internet-Koop ist noch nicht eingerichtet.
+- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Desktop: alle brauchen 0.1.58 / Protokoll 82.** Builds mit abweichendem Protokoll sind inkompatibel. Android-Internet-Koop ist noch nicht eingerichtet.
 
 Welche Versionen zusammenpassen, steht in den Release-Notes und im [CHANGELOG](CHANGELOG.md).
 
