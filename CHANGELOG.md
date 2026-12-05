@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.60 — 2026-12-06
+
+Onkel-Hotfix: Kettenbeine und Gatling unabhängig ablegen/wechseln, Waffenwechsel wieder möglich, Fahrwerksdarstellung und Laufzustand korrigiert. Alle Mitspieler auf 0.1.60 / Protokoll 86 aktualisieren. Vorhandene Spielstände bleiben nutzbar. Windows, experimentelles Linux und Android ARM64 Touch-Vorschau; Linux und neue APK ohne native Geräteabnahme.
+
+
 Alle wesentlichen Änderungen an den Playtest-Paketen von **Sparkz in the Dust**.
 
 Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/). Die neueste Version steht oben.

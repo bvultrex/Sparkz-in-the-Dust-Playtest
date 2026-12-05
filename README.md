@@ -6,23 +6,19 @@ Dies ist das öffentliche Playtest-Repository. Hier liegen die spielbaren Window
 
 ## Download
 
-**[Playtest 0.1.59 herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/tag/v0.1.59)**
+**[Playtest 0.1.60 herunterladen](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/tag/v0.1.60)**
 
-Windows x64, experimentelles Linux x64 und eine **Android-ARM64-Touch-Vorschau**. Auf der Release-Seite unter Assets die passende ZIP beziehungsweise APK wählen. Desktop-Koop: **0.1.59 / Protokoll 85** für alle Mitspieler.
+Windows x64, experimentelles Linux x64 und eine **Android-ARM64-Touch-Vorschau**. Auf der Release-Seite unter Assets die passende ZIP beziehungsweise APK wählen. Desktop-Koop: **0.1.60 / Protokoll 86** für alle Mitspieler.
 
-## Neu in 0.1.59
+## Neu in 0.1.60
 
-- Koop-Heilung/LP beim Weltwechsel und Bewegung nach Beuteduellen korrigiert; Angriffs-FX besser ausgerichtet.
-- ESC-Menü mit bestätigtem Hauptmenü/Beenden. Normale Menüs pausieren die Welt nicht; die gemeinsame Beuteentscheidung behält ihre Schutzpause.
-- Beuteduelle mit gemeinsamem temporärem Level-20-Profil und Basisfähigkeiten. Echte Charakterwerte bleiben gespeichert; verschiedene Ausrüstung behält ihre Eigenschaften.
-- Itemtausch mit Mengenwahl und beidseitiger Bestätigung; Lager-Shops und Versorgung für alle Spieler. Open-World-Beuteabfrage erst ab Selten, gewöhnliche Beute reihum.
-- Abtrünnigenlager respawnt beim Tag-/Nachtwechsel außerhalb der Spielernähe. Batterie-Griffe verbessert, sichtbare Platinen-Schaltkästen ergänzt und Lager-Fundamentflimmern korrigiert.
-- Motorrad mit Schlupf und Drifts: Shift Gas, Leertaste Bremse, Gas+Bremse+A/D für Donuts. Kräftige Kollisionen werfen beide Fahrer physisch ab; sie landen liegend und erholen sich.
-- Kleine Sprungrampe auf der südlichen Ost-West-Straße bei **80/94 m**, nach Osten anfahren. Tempoabhängiger Flug und Landung.
+- Onkels Kettenbeine und Gatling lassen sich unabhängig im Inventar ablegen und austauschen.
+- Waffenwechsel ist wieder möglich; Laufzustand und Darstellung folgen den tatsächlich ausgerüsteten Teilen.
+- Enthält alle Koop-, Welt- und Motorradkorrekturen aus 0.1.59.
 
 Android: APK installieren, bei vorhandener privater Vorschau als Update. Links bewegen, rechts Kamera/Zielen; A Interaktion, B Ausweichen, X Angriff, Y Inventar. Keine eingerichtete EOS-Internet-Anmeldung auf Android. Android–Desktop-LAN, Handy-FPS und neue Touch-Steuerung sind noch auf echten Geräten zu prüfen. Der Start der ersten Controller-APK wurde auf einem Galaxy S20+ / Android13 bestätigt; das ist keine Abnahme dieser neuen APK.
 
-[Technisches Handoff für Grok](HANDOFF_GROK_0.1.59.md) · [Änderungshistorie](CHANGELOG.md)
+[Technisches Handoff für Grok](HANDOFF_GROK_0.1.60.md) · [Änderungshistorie](CHANGELOG.md)
 
 ## Installation
 
@@ -36,7 +32,7 @@ Alle Details zur jeweiligen Version, zur Steuerung und zu bekannten Grenzen steh
 
 **Steam Deck:** In Steam unter *Nicht-Steam-Spiel hinzufügen* die Windows-`Sparkz in the Dust.exe` einbinden und den Windows-Build mit Proton starten. In 0.1.52 ist die integrierte Gamepad-Bildschirmtastatur weiter verbessert (A Eingabe, B Löschen, Y Groß-/Kleinschreibung, Start Bestätigen). In den Einstellungen gibt es die Anzeige-Optionen *Pixelgenau (Letterbox)* (auf PC 640×360 in ganzen Stufen; Android weiterhin 480×270) und *Bildschirm füllen*; auf 1280×800 (16:10) wird *Bildschirm füllen* automatisch vorgeschlagen.
 
-Der Playtest 0.1.59 enthält **Windows x64, Linux x64 und Android ARM64 (Vorschau)**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
+Der Playtest 0.1.60 enthält **Windows x64, Linux x64 und Android ARM64 (Vorschau)**, exportiert mit **Godot 4.7.2**. Linux ist experimentell; nativer Spielstart und EOS-Online-Koop unter Linux sind noch nicht verifiziert.
 
 ## Koop
 
@@ -46,7 +42,7 @@ Es gibt Koop für 2–4 Spieler.
 - **Online mit EOS:** Der Host erstellt eine Sitzung und teilt seinen achtstelligen Einladungscode (erneutes Anklicken kopiert den Code). Mitspieler geben den Code ein und treten bei. Der Host startet danach mit *Base betreten*.
 - **LAN/IP** bleibt zusätzlich verfügbar (Spielport UDP 28730).
 - Wenn der Host die Sitzung beendet, endet sie für alle. Es gibt keinen Hostwechsel und keinen späteren Einstieg.
-- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Desktop: alle brauchen 0.1.59 / Protokoll 85.** Builds mit abweichendem Protokoll sind inkompatibel. Android-Internet-Koop ist noch nicht eingerichtet.
+- Alle Mitspieler brauchen eine Version mit **demselben Koop-Protokoll**. **Desktop: alle brauchen 0.1.60 / Protokoll 86.** Builds mit abweichendem Protokoll sind inkompatibel. Android-Internet-Koop ist noch nicht eingerichtet.
 
 Welche Versionen zusammenpassen, steht in den Release-Notes und im [CHANGELOG](CHANGELOG.md).
 
