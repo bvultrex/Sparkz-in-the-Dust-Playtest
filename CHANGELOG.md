@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.63](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/tag/v0.1.63) — 2026-12-30
+
+Die Waffenwerkbank bietet 13 Rahmen und 34 Bauarten in drei Qualitätsstufen. Anbauten gehören zum gewählten Exemplar. Einbau, Ausbau, Aufwertung und Zerlegung funktionieren auch im Koop. Zweihandwaffen haben eigene Tragehaltungen. Schrittlänge, Körperneigung und das Abfedern nach Motorradsprüngen wurden überarbeitet. Alle Mitspieler benötigen Protokoll 89.
+
+## [0.1.62](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/tag/v0.1.62) — 2026-12-29
+
+Schulterkamera, waffenspezifisches Zielen, begrenzte Munition und Nachladen. Gegner nutzen Deckung. Innenräume erhielten Wände und Decken. Sonne und Mond folgen dem Tageszyklus.
+
+## [0.1.61](https://github.com/bvultrex/Sparkz-in-the-Dust-Playtest/releases/tag/v0.1.61)
+
+Nahkampf-Kombos für 22 Waffen, Schildkonter, mehr Vortrieb bei der Ausweichrolle und eine kurze Trefferpause bei schweren Schlägen.
+
 ## 0.1.60 — 2026-12-06
 
 Onkel-Hotfix: Kettenbeine und Gatling unabhängig ablegen/wechseln, Waffenwechsel wieder möglich, Fahrwerksdarstellung und Laufzustand korrigiert. Alle Mitspieler auf 0.1.60 / Protokoll 86 aktualisieren. Vorhandene Spielstände bleiben nutzbar. Windows, experimentelles Linux und Android ARM64 Touch-Vorschau; Linux und neue APK ohne native Geräteabnahme.
